@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:barley-ai.vercel.app)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --no-src-dir --eslint --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@latest barley --typescript --tailwind --app --no-src-dir --eslint --import-alias \"@/*\" --yes)",
+      "Bash(npm install framer-motion lucide-react geist)",
+      "Bash(npm run build)"
+    ]
+  }
+}
